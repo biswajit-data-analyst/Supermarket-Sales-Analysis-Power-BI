@@ -70,6 +70,7 @@ The forecast was configured to estimate sales trends for the next one month base
 - Evaluate forecasted sales patterns to support future business planning.
 
   Screenshots/ – Dashboard preview images.
+  Link : https://github.com/biswajit-data-analyst/Supermarket-Sales-Analysis-Power-BI/blob/main/Supermarket%20Sales%20Analysis%20Dashboard%20Screenshort.png
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
